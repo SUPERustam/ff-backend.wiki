@@ -1,3 +1,6 @@
+# General view
+
+
 "топики брокера" – у нас парсер который обновляет бд мемов
 
 ![](https://github.com/SUPERustam/ff-backend/assets/64551202/0567c6d2-042c-4b2b-b700-f4375a8efd48)
