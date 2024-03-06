@@ -3,7 +3,7 @@
 0. `cp .env.example .env`
 1. `docker network create ffmemes_network`
 2. Fill out these keys:
-```sh
+```bash
 PREFECT_API_KEY # from your team
 PREFECT_API_URL # from your team
 
@@ -14,7 +14,7 @@ MYSTIC_TOKEN # from your account in mystic or from your team
 ```
 3. `docker-compose up -d --build` – Do it every time, when change any code in repo
 4. Address of your local Postgres db:
-```sh
+```bash
 postgresql://app:app@localhost:65432/app
 ```
 
