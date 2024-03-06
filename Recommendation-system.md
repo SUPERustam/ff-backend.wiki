@@ -1,5 +1,4 @@
-# General view
-
+# Overview
 
 "топики брокера" – у нас парсер который обновляет бд мемов
 
@@ -28,3 +27,10 @@
 Очень важно иметь A/B систему, которая является ключом для улучшения 1 и 3 механизма
 
 >https://habr.com/ru/companies/ozontech/articles/751544/
+
+# Bayesian bandits
+
+To read:
+- https://github.com/bgalbraith/bandits?tab=readme-ov-file
+- Try online bandits: https://learnforeverlearn.com/bandits/
+- How to implement by popular libraries: https://readmedium.com/en/https:/towardsdatascience.com/bayesian-bandits-explained-simply-a5b43d9d5e38 + [kaggle](https://www.kaggle.com/code/mlwhiz/bayesian-bandits/notebook?scriptVersionId=17478592)
