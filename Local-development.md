@@ -9,7 +9,7 @@ PREFECT_API_URL # from your team
 
 TELEGRAM_BOT_USERNAME # get bot from https://t.me/BotFather
 TELEGRAM_BOT_TOKEN # get token from https://t.me/BotFather 
-MEME_STORAGE_TELEGRAM_CHAT_ID # you can use any chat even your personal account: use https://t.me/ShowJsonBot to learn your chat_id
+MEME_STORAGE_TELEGRAM_CHAT_ID # you can use any chat, even your personal account: use https://t.me/ShowJsonBot to learn your chat_id. In this chat_id bot will send memes to upload to tg
 MYSTIC_TOKEN # from your account in mystic or from your team
 ```
 3. `docker-compose up -d --build` – Do it every time, when change any code in repo
