@@ -51,8 +51,8 @@ Channels:
 ## Bayesian bandits
 
 To learn:
-- Explanation(text): https://readmedium.com/en/https:/towardsdatascience.com/multi-armed-bandits-thompson-sampling-algorithm-fea205cf31df [video](https://www.youtube.com/watch?v=Zgwfw3bzSmQ)
-- library: https://github.com/bayesianbandits/bayesianbandits [docs](https://bayesianbandits.readthedocs.io/en/latest/notebooks/demo.html)
+- Explanation(text): https://readmedium.com/en/https:/towardsdatascience.com/multi-armed-bandits-thompson-sampling-algorithm-fea205cf31df + [video](https://www.youtube.com/watch?v=Zgwfw3bzSmQ)
+- library: https://github.com/bayesianbandits/bayesianbandits + [docs](https://bayesianbandits.readthedocs.io/en/latest/notebooks/demo.html)
 - Usefull links: https://github.com/bgalbraith/bandits?tab=readme-ov-file
 - Try online bandits: https://learnforeverlearn.com/bandits/
 - How to implement by popular libraries: https://readmedium.com/en/https:/towardsdatascience.com/bayesian-bandits-explained-simply-a5b43d9d5e38 + [kaggle](https://www.kaggle.com/code/mlwhiz/bayesian-bandits/notebook?scriptVersionId=17478592)
