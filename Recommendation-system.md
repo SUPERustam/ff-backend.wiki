@@ -38,6 +38,14 @@ https://www.youtube.com/watch?v=Zgwfw3bzSmQ
 
 >https://habr.com/ru/companies/ozontech/articles/751544/
 
+# Main feed
+https://github.com/ffmemes/ff-backend/blob/production/src/recommendations/candidates.py
+
+# TopHot feed
+Channels:
+- Russian: https://t.me/fastfoodmemes
+- English: https://t.me/fast_food_memes
+
 # ML feed
 
 ## Bayesian bandits
