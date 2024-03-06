@@ -1,3 +1,5 @@
+# First start
+
 0. `cp .env.example .env`
 1. `docker network create ffmemes_network`
 2. Fill out these keys:
@@ -16,5 +18,12 @@ MYSTIC_TOKEN # from your account in mystic or from your team
 postgresql://app:app@localhost:65432/app
 ```
 
-
-## Start parsing
+# Start parsing tg
+0. Add sources to `meme_source` with `parsing_enabled`.
+*Alternative* Make you admin via db: `user.type = “admin”`, then you can send links to sources in your tgbot to uploud memes from VK/Telegram
+1. Run this code via `docker compose exec app ipython`
+```python
+from src.flows.parsers.tg import parse_telegram_sources
+a = await parse_telegram_sources()
+```
+2. View tables `raw*` and `memes` to check results
