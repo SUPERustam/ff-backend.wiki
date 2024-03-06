@@ -20,7 +20,8 @@ postgresql://app:app@localhost:65432/app
 
 # Start parsing tg
 0. Add sources to `meme_source` with `parsing_enabled`.
-*Alternative* Make you admin via db: `user.type = “admin”`, then you can send links to sources in your tgbot to uploud memes from VK/Telegram
+
+*Alternative:* Make you admin via db: `user.type = “admin”`, then you can send links to sources in your tgbot to uploud memes from VK/Telegram
 1. Run this code via `docker compose exec app ipython`
 ```python
 from src.flows.parsers.tg import parse_telegram_sources
