@@ -17,21 +17,6 @@ MYSTIC_TOKEN # from your account in mystic or from your team
 ```bash
 postgresql://app:app@localhost:65432/app
 ```
-5. Run docker, add extension to postgres and rebuild docker compose:
-```bash
-# run docker
-
-# add extension
-docker compose exec app bash
-psql postgresql://app:app@localhost:65432/app
-CREATE EXTENSION pg_trgm;
-^D
-
-# rebuild
-docker-compose up -d --build 
-```
-
-*TODO:* do it automatic in alembic
 
 # Start parsing tg
 0. Add sources to `meme_source` with `parsing_enabled`.
