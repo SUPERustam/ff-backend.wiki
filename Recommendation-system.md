@@ -67,6 +67,7 @@ Channels:
 >https://t.me/c/2095814714/2389
 
 # ML feed
+- https://github.com/gorse-io/gorse
 
 ## Bayesian bandits
 
