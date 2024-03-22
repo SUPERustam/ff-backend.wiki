@@ -9,7 +9,6 @@ https://www.youtube.com/watch?v=Zgwfw3bzSmQ
 
 
 # Overview
-
 "топики брокера" – у нас парсер который обновляет бд мемов
 
 ![](https://github.com/SUPERustam/ff-backend/assets/64551202/0567c6d2-042c-4b2b-b700-f4375a8efd48)
@@ -29,14 +28,23 @@ https://www.youtube.com/watch?v=Zgwfw3bzSmQ
 3) ML feed.
 Самая сложная штука, которая настраивается долго. Автор использует HDFS для обмена большими данными, но для наших задач хватит одного mlflow. Стек: mlflow, python (+ml либы)
 
+- Четко описать свое УТП, и прошить его в контент или на каждый экран в разных видах
+- Убрать подальше все потери в виде непроверенного контента. Показывать его только кор пользователям
 
+
+>https://habr.com/ru/companies/ozontech/articles/751544/
+
+
+# Metrics
 Главные метрики:
 ⁃ Продолжительность сессии, глубина пролистывания/выдачи мемов — на это ранжирование влияет напрямую.
 ⁃ Автор ставит такие цели (пока не знаю насколько это реалистично для нас). DAU/MAU – 30/40%, Retention на следующий день – 50%, месяц – 55%
 
+to read:
+- https://www.adsmurai.com/en/articles/tiktok-metrics-to-analyze
+
 Очень важно иметь A/B систему, которая является ключом для улучшения 1 и 3 механизма
 
->https://habr.com/ru/companies/ozontech/articles/751544/
 
 # Main feed
 https://github.com/ffmemes/ff-backend/blob/production/src/recommendations/candidates.py
@@ -45,6 +53,15 @@ https://github.com/ffmemes/ff-backend/blob/production/src/recommendations/candid
 Channels:
 - Russian: https://t.me/fastfoodmemes
 - English: https://t.me/fast_food_memes
+
+
+### Холодной старт
+Если коротко, то ТикТок:
+1. Выбирает популярное в этом регионе и на этом языке: для нового пользователя надо показывать только проверенное
+2. Первые 100-200 просмотров показывает популярное плюс замешивает шум
+3. Эти тиктоки будут с музыкой: всегда всегда должно быть поддержано уникальные фичи (УТП) сервиса
+4. После того как наберутся данные – врубает персонализацию, и уменьшает процент популярного
+
 
 # ML feed
 
