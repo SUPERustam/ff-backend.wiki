@@ -21,8 +21,14 @@ New ([PR#54](https://github.com/ffmemes/ff-backend/pull/54)):
 ![telegram-cloud-photo-size-2-5193182044816005876-y](https://github.com/SUPERustam/ff-backend/assets/64551202/044d66fe-4f61-4d89-8135-9de248ad65c6)
 
 
-
 ```
-New: (60 * 60 + 8 * 60 + 2.14) / 1554 ~= 2.627 (seconds/one success image)
+Old:
+3183 - 2087 = 1096 (success OCR images per 24 hours)
+
+New:
+2018 - 464 = 1554 (success OCR images per 24 hours) 
+Boost +50% against old system.
+
+(60 * 60 + 8 * 60 + 2.14) / 1554 ~= 2.627 (seconds/one success OCR image)
 For our budget (50$ with T4): 65 * 60 * 60 / 2.657 = 89074 (pictures)
 ```
