@@ -7,7 +7,7 @@ T4 better than A100 (10GB slice) in both performance and cost.
 ### Cost (for 50$ in month):
 
 - A100-10GB: 1$/hour * 50 = 50 hours
-- T4: 20$ per 5 hours (4$/hour) + 8$ per 5 hours (1.6 $/hour) + 22\$ per 55 hours (0.4$/hour) = 65 hours
+- T4: 20 $ per 5 hours (4$/hour) + 8$ per 5 hours (1.6 $/hour) + 22 $ per 55 hours (0.4$/hour) = 65 hours
 
 ![telegram-cloud-photo-size-2-5422379912255363434-y](https://github.com/SUPERustam/ff-backend/assets/64551202/3a630736-91de-4832-8012-7181df44bc6e)
 
