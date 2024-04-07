@@ -31,3 +31,9 @@ a = await parse_telegram_sources()
 
 
 # Start bot
+1. Setup bot using instruction
+2. Run bot using docker
+3. Parse some memes. You need to have at least a few memes with status "ok"
+
+### Turn on inline mode
+In [BotFather](https://t.me/BotFather) turn on inline mode
