@@ -37,7 +37,9 @@ a = await parse_telegram_sources()
 
 *For turn on inline mode in bot, you need to turn on inline mode in [BotFather](https://t.me/BotFather)*
 
-2. Run bot using docker
-3. Parse some memes. You need to have at least a few memes with status "ok"
-
-### Turn on inline mode
+2. Comment this line in `src/tgbot/handlers/language.py`
+```python
+await clear_meme_queue_for_user(update.effective_user.id)
+```
+3. Run bot using docker
+4. Parse some memes. You need to have at least a few memes with status "ok" and type "image"
